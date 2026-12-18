@@ -1,0 +1,6 @@
+{
+  "name": "SSS MUSCLE FACTORY",
+  "description": "Modern strength, conditioning, and fitness training center. Explore membership plans, training programs, certified coaches, and facility gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
